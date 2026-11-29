@@ -209,3 +209,5 @@ a[href^="tel:"]{white-space:nowrap}
 .bio-photo img{width:100%;height:auto;display:block;border:4px solid #fff;outline:3px solid var(--green)}
 .bio-photo figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 @media (max-width:600px){.bio-photo{width:42%;margin:4px 16px 8px 0}.bio-photo figcaption{font-size:11px}}
+/* Orange divider between artists in multi-artist articles */
+hr.artist-divider{clear:both;border:0;border-top:3px solid var(--orange);margin:36px 0 8px}
