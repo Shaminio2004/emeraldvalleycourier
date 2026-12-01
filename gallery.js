@@ -1,6 +1,6 @@
 // Clickable photo gallery: tap a thumbnail in .photo-grid to view it large.
 (function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.photo-grid a'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.photo-grid a:not(.dl)'));
   if (!links.length) return;
   var box = document.createElement('div');
   box.className = 'lightbox';

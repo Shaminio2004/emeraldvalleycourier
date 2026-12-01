@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Show Photos: Free Downloads | Emerald Valley Courier</title>
+<meta name="description" content="Free downloads of Emerald Valley Courier live show photos: Polyrhythmics, Alborosie and Shengen Clan, Steel Pulse and more, shot by Paolos Kidanemariam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://www.emeraldvalleycourier.com/photos.html">
+<meta property="og:title" content="Live Show Photos: Free Downloads">
+<meta property="og:description" content="Free downloads of EVC live show photos. Share them with credit.">
+<meta property="og:url" content="https://www.emeraldvalleycourier.com/photos.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emerald Valley Courier">
+<meta property="og:image" content="https://www.emeraldvalleycourier.com/images/polyrhythmics-live-ben-bloom-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.show{margin:34px 0 10px}
+.show h2{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,3vw,32px);line-height:1.15}
+.show .meta{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.show .meta a{color:var(--green);font-weight:600}
+.dl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.dl-item{background:var(--card,#fff);border:1px solid var(--line);display:flex;flex-direction:column}
+.dl-item a.view{display:block;aspect-ratio:1;overflow:hidden;background:#ddd}
+.dl-item a.view img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.dl-item a.view:hover img{transform:scale(1.04)}
+.dl-item a.dl{aspect-ratio:auto;display:block;text-align:center;padding:9px 6px;font-weight:700;font-size:13px;text-decoration:none;color:#111;background:var(--orange)}
+.dl-item a.dl:hover{filter:brightness(.95)}
+.credit{background:#fff7ef;border-left:4px solid var(--orange);padding:14px 16px;font-size:15px;margin:18px 0 6px}
+hr.show-divider{border:0;border-top:3px solid var(--orange);margin:40px 0 0}
+@media (max-width:800px){.dl-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span id="today">Eugene, Oregon</span>
+  <span>Submissions: <a href="mailto:evc541news@gmail.com">evc541news@gmail.com</a> · Call: <a href="tel:+15419709891">(541) 970-9891</a></span>
+</div></div>
+
+<header class="mast">
+  <svg class="waves" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#3cb48c" stroke-width="1.5">
+      <path d="M0 150 C 200 60, 400 240, 600 150 S 1000 60, 1200 150"/>
+      <path d="M0 170 C 200 80, 400 260, 600 170 S 1000 80, 1200 170"/>
+      <path d="M0 130 C 200 40, 400 220, 600 130 S 1000 40, 1200 130"/>
+      <path d="M0 190 C 220 110, 380 270, 600 190 S 980 110, 1200 190"/>
+      <path d="M0 110 C 220 30, 380 190, 600 110 S 980 30, 1200 110"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <a class="logo" href="index.html">Emerald Valley Courier</a>
+    <div class="tag">Reggae · World Music · Bands</div>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reggae.html">Reggae</a></li>
+        <li><a href="world.html">World</a></li>
+        <li><a href="bands.html">Bands</a></li>
+        <li><a href="live.html">Live</a></li>
+        <li><a href="photos.html" class="active">Photos</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>Live Show Photos</h1>
+    <p>Free downloads from the shows we cover. Tap a photo to see it large, or hit <strong>Download</strong> to save the full-size file.</p>
+  </div>
+  <div class="credit"><strong>Free to share with credit:</strong> &ldquo;Photo: Paolos Kidanemariam / Emerald Valley Courier.&rdquo; Bands, venues and fans welcome. For high-resolution originals or press use, email <a href="mailto:evc541news@gmail.com?subject=Photo%20request">evc541news@gmail.com</a>.</div>
+  <div id="shows"><p style="color:var(--muted);margin-top:24px">Loading photos&hellip;</p></div>
+</main>
+<script>
+(function(){
+  var REPO='Shaminio2004/emeraldvalleycourier';
+  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function niceTitle(folder){
+    var m=folder.match(/^(\d{4})-(\d{2})-(\d{2})-(.*)$/);
+    var words=(m?m[4]:folder).split('-').map(function(w){return w.charAt(0).toUpperCase()+w.slice(1);}).join(' ');
+    return {title:words,date:m?months[+m[2]-1]+' '+(+m[3])+', '+m[1]:'',venue:''};
+  }
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function render(shows){
+    var out=document.getElementById('shows'); out.innerHTML='';
+    shows.forEach(function(s,n){
+      if(!s.files.length) return;
+      var sec=document.createElement('section'); sec.className='show';
+      var meta=[s.date,s.venue].filter(Boolean).join(' · ');
+      var html=(n?'<hr class="show-divider">':'')+'<h2>'+esc(s.title)+'</h2><p class="meta">'+esc(meta)+(s.story?' · <a href="'+esc(s.story)+'">Read the story &rarr;</a>':'')+' · '+s.files.length+' photos</p><div class="dl-grid photo-grid">';
+      s.files.forEach(function(f,i){
+        var src='photos/'+s.folder+'/'+f, alt=s.title+' live, photo '+(i+1);
+        var name=s.folder+'-EVC-'+(i+1)+f.slice(f.lastIndexOf('.'));
+        html+='<div class="dl-item"><a class="view" href="'+esc(src)+'" data-caption="'+esc(s.title+(s.venue?' · '+s.venue:'')+' · Photo: Paolos Kidanemariam / EVC')+'"><img src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy"></a><a class="dl" href="'+esc(src)+'" download="'+esc(name)+'">&#8681; Download</a></div>';
+      });
+      sec.innerHTML=html+'</div>'; out.appendChild(sec);
+    });
+    var g=document.createElement('script'); g.src='gallery.js'; document.body.appendChild(g);
+  }
+  fetch('photos/index.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(idx){
+    var known={}; idx.shows.forEach(function(s){known[s.folder]=s;});
+    return fetch('https://api.github.com/repos/'+REPO+'/contents/photos').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(list){
+      var dirs=list.filter(function(x){return x.type==='dir';}).map(function(x){return x.name;}).sort().reverse();
+      return Promise.all(dirs.map(function(d){
+        return fetch('https://api.github.com/repos/'+REPO+'/contents/photos/'+d).then(function(r){return r.json();}).then(function(files){
+          var info=known[d]||niceTitle(d);
+          return {folder:d,title:info.title,date:info.date,venue:info.venue||'',story:info.story||'',
+            files:files.filter(function(f){return /\.(jpe?g|png|webp)$/i.test(f.name);}).map(function(f){return f.name;}).sort()};
+        });
+      }));
+    }).catch(function(){ return idx.shows.slice().sort(function(a,b){return a.folder<b.folder?1:-1;}); });
+  }).then(render).catch(function(){document.getElementById('shows').innerHTML='<p>Photos could not load. Please refresh.</p>';});
+})();
+</script>
+
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><strong>Emerald Valley Courier</strong><br>Reggae · World Music · Bands · Eugene, Oregon</div>
+      <nav aria-label="Footer">
+        <a href="reggae.html">Reggae</a><a href="world.html">World</a><a href="bands.html">Bands</a><a href="live.html">Live</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="small">© <span id="yr">2026</span> Emerald Valley Courier. All rights reserved. · <a href="mailto:evc541news@gmail.com">evc541news@gmail.com</a> · <a href="tel:+15419709891">(541) 970-9891</a></div>
+  </div>
+</footer>
+
+<script>
+  const d = new Date();
+  document.getElementById('yr').textContent = d.getFullYear();
+  document.getElementById('today').textContent =
+    d.toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric', year:'numeric'}) + ' · Eugene, Oregon';
+</script>
+</body>
+</html>

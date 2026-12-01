@@ -1,0 +1,71 @@
+{
+ "note": "Each folder in /photos is one show. To add a show, upload photos into a new folder named YYYY-MM-DD-band-venue-city, then add an entry here for a nicer title.",
+ "shows": [
+  {
+   "folder": "2026-11-19-polyrhythmics-wow-hall-eugene",
+   "title": "Polyrhythmics",
+   "venue": "WOW Hall, Eugene",
+   "date": "November 19, 2026",
+   "story": "polyrhythmics-wow-hall-review-2026.html",
+   "files": [
+    "paolos-ben-bloom-wow-hall.jpg",
+    "polyrhythmics-live-ben-bloom-1.jpg",
+    "polyrhythmics-live-ben-bloom-2.jpg",
+    "polyrhythmics-live-drums-sax.jpg"
+   ]
+  },
+  {
+   "folder": "2026-10-20-alborosie-shengen-clan-the-get-down-portland",
+   "title": "Alborosie & Shengen Clan",
+   "venue": "The Get Down, Portland",
+   "date": "October 20, 2026",
+   "story": "alborosie-get-down-2026.html",
+   "files": [
+    "alb-backstage-paolos.jpg",
+    "alb-backstage-thumbs.jpg",
+    "alb-band-backstage.jpg",
+    "alb-band-wide.jpg",
+    "alb-crowd-hands.jpg",
+    "alb-crowd.jpg",
+    "alb-drums-green.jpg",
+    "alb-stage-band.jpg",
+    "alb-stage-green.jpg",
+    "alb-stage-red.jpg",
+    "alb-venue-entrance.jpg",
+    "alb-venue-sign.jpg",
+    "sc-bass-guitar.jpg",
+    "sc-bassist.jpg",
+    "sc-crowd.jpg",
+    "sc-drum-kit.jpg",
+    "sc-drummer.jpg",
+    "sc-groove.jpg",
+    "sc-guitar-drums.jpg",
+    "sc-guitarist.jpg",
+    "sc-motion.jpg",
+    "sc-onstage-1.jpg",
+    "sc-onstage-2.jpg",
+    "sc-stage-full.jpg"
+   ]
+  },
+  {
+   "folder": "2026-10-08-steel-pulse-mcdonald-theatre-eugene",
+   "title": "Steel Pulse",
+   "venue": "McDonald Theatre, Eugene",
+   "date": "October 8, 2026",
+   "story": "steel-pulse-mcdonald-theatre-2026.html",
+   "files": [
+    "sp-backstage-bassist.jpg",
+    "sp-backstage-guitarist.jpg",
+    "sp-backstage-trio.jpg",
+    "sp-bassist-stage.jpg",
+    "sp-hinds-guitar.jpg",
+    "sp-hinds-selfie.jpg",
+    "sp-hinds-sings-2.jpg",
+    "sp-hinds-sings.jpg",
+    "sp-onstage-view.jpg",
+    "sp-stage-flag.jpg",
+    "sp-stage-wide.jpg"
+   ]
+  }
+ ]
+}
